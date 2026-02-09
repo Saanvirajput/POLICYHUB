@@ -1,0 +1,29 @@
+{
+    "name": "Privacy Policy Template",
+    "category": "privacy",
+    "version": "1.0.0",
+    "sections": [
+        {
+            "title": "Information We Collect",
+            "content": "We collect information that you provide directly to us, including when you create an account, use our services, or communicate with us."
+        },
+        {
+            "title": "How We Use Your Information",
+            "content": "We use the information we collect to provide, maintain, and improve our services, as well as to communicate with you."
+        },
+        {
+            "title": "Information Sharing",
+            "content": "We do not share your personal information with third parties except as described in this privacy policy."
+        },
+        {
+            "title": "Data Security",
+            "content": "We implement appropriate technical and organizational measures to protect your personal information."
+        },
+        {
+            "title": "Your Rights",
+            "content": "You have the right to access, correct, or delete your personal information at any time."
+        }
+    ],
+    "effectiveDate": "2024-01-01",
+    "lastUpdated": "2024-01-01"
+}

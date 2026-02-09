@@ -1,0 +1,29 @@
+{
+    "name": "Terms of Service Template",
+    "category": "terms",
+    "version": "1.0.0",
+    "sections": [
+        {
+            "title": "Acceptance of Terms",
+            "content": "By accessing and using this service, you accept and agree to be bound by the terms and provision of this agreement."
+        },
+        {
+            "title": "Use License",
+            "content": "Permission is granted to temporarily access the materials on our service for personal, non-commercial transitory viewing only."
+        },
+        {
+            "title": "Disclaimer",
+            "content": "The materials on our service are provided on an 'as is' basis. We make no warranties, expressed or implied."
+        },
+        {
+            "title": "Limitations",
+            "content": "In no event shall our company or its suppliers be liable for any damages arising out of the use or inability to use our service."
+        },
+        {
+            "title": "Modifications",
+            "content": "We may revise these terms of service at any time without notice. By using this service you are agreeing to be bound by the current version of these terms."
+        }
+    ],
+    "effectiveDate": "2024-01-01",
+    "lastUpdated": "2024-01-01"
+}

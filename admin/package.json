@@ -1,0 +1,25 @@
+{
+    "name": "policyhub-admin",
+    "version": "1.0.0",
+    "description": "PolicyHub Admin Dashboard",
+    "type": "module",
+    "scripts": {
+        "dev": "vite --port 5174",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-router": "^7.13.0",
+        "axios": "^1.6.2",
+        "lucide-react": "^0.487.0",
+        "motion": "^12.23.24"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.7.0",
+        "@tailwindcss/vite": "^4.1.12",
+        "tailwindcss": "^4.1.12",
+        "vite": "^6.3.5"
+    }
+}
