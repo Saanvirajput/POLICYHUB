@@ -27,7 +27,7 @@ export function ContactPage() {
     {
       icon: Phone,
       title: "Call Us",
-      description: "+91 7060154665",
+      description: "+91 9818122021",
       detail: "Mon-Fri, 9am-6pm IST",
     },
     {

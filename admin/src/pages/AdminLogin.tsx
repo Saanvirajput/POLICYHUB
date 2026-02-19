@@ -1,21 +1,33 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { motion } from "motion/react";
-import { Lock, Mail, ArrowRight, ShieldCheck } from "lucide-react";
+import { motion, AnimatePresence } from "motion/react";
+import { Lock, Mail, ArrowRight, ShieldCheck, AlertCircle } from "lucide-react";
 
 export function AdminLogin() {
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
+    const [error, setError] = useState("");
     const [loading, setLoading] = useState(false);
     const navigate = useNavigate();
 
     const handleLogin = (e: React.FormEvent) => {
         e.preventDefault();
+        setError("");
         setLoading(true);
+
         // Simulate API call
         setTimeout(() => {
             setLoading(false);
-            navigate("/dashboard");
+
+            // Check credentials
+            const isEmailValid = email.toLowerCase() === "policyhub26@gmail.com";
+            const isPasswordValid = password === "@@saanvi@@9204@@";
+
+            if (isEmailValid && isPasswordValid) {
+                navigate("/dashboard");
+            } else {
+                setError("Invalid credentials. Access restricted to authorized personnel.");
+            }
         }, 1500);
     };
 
@@ -50,6 +62,20 @@ export function AdminLogin() {
                         <h1 className="text-3xl font-bold text-white mb-2 tracking-tight">Admin Portal</h1>
                         <p className="text-slate-400">Secure access for authorized personnel only</p>
                     </div>
+
+                    <AnimatePresence>
+                        {error && (
+                            <motion.div
+                                initial={{ opacity: 0, y: -10, height: 0 }}
+                                animate={{ opacity: 1, y: 0, height: "auto" }}
+                                exit={{ opacity: 0, y: -10, height: 0 }}
+                                className="mb-6 bg-red-500/10 border border-red-500/20 rounded-xl p-4 flex items-center gap-3 text-red-400"
+                            >
+                                <AlertCircle className="w-5 h-5 flex-shrink-0" />
+                                <p className="text-sm font-medium">{error}</p>
+                            </motion.div>
+                        )}
+                    </AnimatePresence>
 
                     <form onSubmit={handleLogin} className="space-y-6">
                         <div>
